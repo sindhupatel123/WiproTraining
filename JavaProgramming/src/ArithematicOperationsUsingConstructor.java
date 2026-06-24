@@ -1,0 +1,35 @@
+class Arithmetic {
+    int a, b;
+
+    // Constructor
+    Arithmetic(int x, int y) {
+        a = x;
+        b = y;
+    }
+
+    void add() {
+        System.out.println("Addition = " + (a + b));
+    }
+
+    void sub() {
+        System.out.println("Subtraction = " + (a - b));
+    }
+
+    void mul() {
+        System.out.println("Multiplication = " + (a * b));
+    }
+
+    void div() {
+        System.out.println("Division = " + (a / b));
+    }
+
+    public static void main(String[] args) {
+        Arithmetic obj = new Arithmetic(20, 10);
+
+        obj.add();
+        obj.sub();
+        obj.mul();
+        obj.div();
+    }
+}
+    

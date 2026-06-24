@@ -1,0 +1,8 @@
+a = int(input("Enter a number: "))
+b = float(input("Enter a decimal number: "))
+c = input("Enter a string: ")
+d = int(bool(input("Enter a boolean value (0 or 1): ")))
+print(a)
+print(b)
+print(c)
+print(d)
